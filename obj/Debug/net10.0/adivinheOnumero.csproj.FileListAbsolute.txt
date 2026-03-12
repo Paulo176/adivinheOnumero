@@ -1,0 +1,14 @@
+D:\CrisTech\adivinheOnumero\bin\Debug\net10.0\adivinheOnumero.exe
+D:\CrisTech\adivinheOnumero\bin\Debug\net10.0\adivinheOnumero.deps.json
+D:\CrisTech\adivinheOnumero\bin\Debug\net10.0\adivinheOnumero.runtimeconfig.json
+D:\CrisTech\adivinheOnumero\bin\Debug\net10.0\adivinheOnumero.dll
+D:\CrisTech\adivinheOnumero\bin\Debug\net10.0\adivinheOnumero.pdb
+D:\CrisTech\adivinheOnumero\obj\Debug\net10.0\adivinheOnumero.GeneratedMSBuildEditorConfig.editorconfig
+D:\CrisTech\adivinheOnumero\obj\Debug\net10.0\adivinheOnumero.AssemblyInfoInputs.cache
+D:\CrisTech\adivinheOnumero\obj\Debug\net10.0\adivinheOnumero.AssemblyInfo.cs
+D:\CrisTech\adivinheOnumero\obj\Debug\net10.0\adivinheOnumero.csproj.CoreCompileInputs.cache
+D:\CrisTech\adivinheOnumero\obj\Debug\net10.0\adivinheOnumero.dll
+D:\CrisTech\adivinheOnumero\obj\Debug\net10.0\refint\adivinheOnumero.dll
+D:\CrisTech\adivinheOnumero\obj\Debug\net10.0\adivinheOnumero.pdb
+D:\CrisTech\adivinheOnumero\obj\Debug\net10.0\adivinheOnumero.genruntimeconfig.cache
+D:\CrisTech\adivinheOnumero\obj\Debug\net10.0\ref\adivinheOnumero.dll
